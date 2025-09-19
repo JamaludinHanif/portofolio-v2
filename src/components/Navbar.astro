@@ -1,0 +1,31 @@
+<header class="header_area" style="background-color: #F5F5F5;">
+    <div class="main_menu">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container">
+                <!-- Brand and toggle get grouped for better mobile display -->
+                <a class="navbar-brand logo_h" href="#home"><img src="https://jamaludinhanif.github.io/portofolio-hanif/dist/img/logo%20by%20tegar.png" width="50" alt=""></a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <!-- Collect the nav links, forms, and other content for toggling -->
+                <div class="collapse navbar-collapse offset" id="navbarSupportedContent">
+                    <ul class="nav navbar-nav menu_nav justify-content-end">
+                        <li class="nav-item"><a class="nav-link" href="#about">Tentang Saya</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#skills">Skill Teknologi</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Projek</a></li>
+                        <li class="nav-item"><a class="nav-link" onclick="contactMe()" href="#contact">Kontak Saya</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<script is:inline>
+    function contactMe(){
+        $("#form-email").focus();
+    }
+</script>

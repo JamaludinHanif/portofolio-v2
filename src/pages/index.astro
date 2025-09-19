@@ -1,0 +1,374 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Skills from "../components/Skills.astro";
+import Project from "../components/Project.astro";
+import ProjectDetail from "../components/ProjectDetail.astro";
+
+const pathPublic = "../../public";
+
+function downloadCV() {
+  const link = document.createElement("a");
+  link.href = "/cv.pdf"; // Sesuaikan dengan path file
+  link.download = "CV_Hanif.pdf"; // Nama file saat di-download
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+}
+---
+
+<Layout title="Jamaludin Hanif | Full Stack Developer">
+  <main>
+    <!--================ Start Home Banner Area =================-->
+    <section class="home_banner_area" id="home">
+      <div class="banner_inner">
+        <div class="container">
+          <div class="row" style="display: flex; align-items: center;">
+            <div class="col-lg-8">
+              <div class="banner_content text-md-start">
+                <h6 class="text-uppercase">Haloo🖐️</h6>
+                <h2 class="text-uppercase display-4">Saya Jamaludin Hanif</h2>
+                <h6 class="text-uppercase">( Full Stack Developer )</h6>
+                <div
+                  class="d-flex justify-content-center justify-content-md-start mt-3"
+                >
+                  <a class="primary_btn" href="#contact"
+                    ><span>Hubungi Saya</span></a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="profile_img">
+                <img
+                  class="img-fluid"
+                  src="img/banner/hanif-right.png"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--================ End Home Banner Area =================-->
+    <div class="" style="height: 20px"></div>
+    <!--================ Start About Us Area =================-->
+    <section class="about_area" id="about">
+      <div class="banner_inner">
+        <div class="container">
+          <div class="row" style="display: flex; align-items: center;">
+            <div class="col-lg-5">
+              <div class="profile_img">
+                <img class="img-fluid" src="img/banner/hanif-left.png" alt="" />
+              </div>
+            </div>
+
+            <div class="offset-lg-1 col-lg-5">
+              <div class="main_title text-left">
+                <h2>Tentang saya<br /></h2>
+                <p>
+                  Saya adalah seorang Junior Developer yang memiliki semangat
+                  tinggi dalam dunia pengembangan web dan aplikasi. saya akan terus belajar dan mengembangkan keterampilan
+                  saya agar dapat berkontribusi secara maksimal dalam setiap
+                  proyek. <br /> <br /> Saya mampu bekerja secara tim maupun individu, dan
+                  beradaptasi dengan cepat terhadap teknologi baru.
+                </p>
+                <a
+                  class="primary_btn"
+                  target="_blank"
+                  href="https://drive.google.com/file/d/1dq-UabhQ3yai-D8zJWIdhpHDpfhh-QVR/view?usp=sharing"
+                  ><span>Download CV</span></a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--================ End About Us Area =================-->
+    <div class="" style="height: 20px"></div>
+    <!--================ Start Skills Area =================-->
+
+    <section class="skills_area" id="skills">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <div class="main_title">
+              <h2>Skill Dan Tekhnologi</h2>
+            </div>
+          </div>
+        </div>
+
+        <Skills />
+      </div>
+    </section>
+
+    <!--================ End Skills Area =================-->
+    <div class="" style="height: 20px"></div>
+    <!--================ Start Projects Area =================-->
+    <section class="projects_area" id="projects">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <div class="main_title">
+              <h2>Projek</h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <Project
+            title="Klabbelanja"
+            img="/img/portfolio/klabbelanja.png"
+            about="Klabbelanja adalah aplikasi E-Commerce yang menyediakan produk kebutuhan sehari-hari sesuai kebutuhan dengan harga yang kompetitif, disertai banyak insentif yang bisa didapat dengan bertransaksi di Klabbelanja"
+            stacks={[
+              "HTML",
+              "CSS",
+              "JavaScript",
+              "React Js",
+              "Tailwind CSS",
+              "Ant Design",
+            ]}
+            website="https://app.klabbelanja.com/"
+            github=""
+          />
+
+          <Project
+            title="Adiva co id"
+            img="/img/portfolio/adiva.png"
+            about="Website ini berfungsi menjadi profile company, portfolio, sekaligus e-commerce untuk PT. Adiva Sumber Solusi"
+            stacks={[
+              "HTML",
+              "CSS",
+              "PHP",
+              "JavaScript",
+              "Laravel",
+              "Tailwind CSS",
+              "Bootstrap",
+              "jQuery",
+              "MySQL",
+            ]}
+            website="https://adiva.co.id/"
+            github=""
+          />
+
+          <Project
+            title="Klinik Ulil Albab (profile company)"
+            img="/img/portfolio/ulil-albab-landingpage.png"
+            about="Website company profile untuk klinik ulil albab"
+            stacks={["HTML", "CSS", "JavaScript", "Bootstrap"]}
+            website="https://elmahealthcare.co.id/"
+            github=""
+          />
+
+          <Project
+            title="Klinik Ulil Albab (app)"
+            img="/img/portfolio/app-ulil-albab.png"
+            about="Aplikasi sistem klinik ulil albab yang digunakan untuk me manage pasien, lab, dll. pada aplikasi ini saya berkontribusi pada bagian authentifikasi dan CRUD sekaligus export import pada beberapa main data"
+            stacks={[
+              "HTML",
+              "CSS",
+              "PHP",
+              "JavaScript",
+              "Laravel",
+              "jQuery",
+              "Bootstrap",
+              "MySQL",
+            ]}
+            website="https://app.elmahealthcare.co.id/"
+            github=""
+          />
+
+          <Project
+            title="Usaha Bersama (admin)"
+            img="/img/portfolio/usaha-bersama-admin.png"
+            about="Usaha Bersama adalah sebuah aplikasi e-commerce untuk sebuah toko grosir, didalam admin sendiri, admin dapat me manage produk, penjualan, account, dan seller"
+            stacks={[
+              "HTML",
+              "CSS",
+              "PHP",
+              "JavaScript",
+              "Laravel",
+              "jQuery",
+              "Bootstrap",
+              "MySQL",
+            ]}
+            website="https://usaha-bersama.hanifdev.my.id/auth"
+            github="https://github.com/JamaludinHanif/Usaha-Bersama"
+          />
+
+          <Project
+            title="Usaha Bersama (pembeli)"
+            img="/img/portfolio/usaha-bersama-buyer.png"
+            about="Usaha Bersama adalah sebuah aplikasi e-commerce untuk sebuah toko grosir, didalam aplikasi pengguna dapat melakukan pembelian/pemesannan, riwayat transaksi, dll"
+            stacks={[
+              "HTML",
+              "CSS",
+              "PHP",
+              "JavaScript",
+              "Laravel",
+              "jQuery",
+              "Tailwind CSS",
+              "MySQL",
+            ]}
+            website="https://usaha-bersama.hanifdev.my.id/"
+            github="https://github.com/JamaludinHanif/Usaha-Bersama"
+          />
+
+          <Project
+            title="Usaha Bersama (penjual)"
+            img="/img/portfolio/usaha-bersama-penjual.png"
+            about="Usaha Bersama adalah sebuah aplikasi e-commerce untuk sebuah toko grosir, ini adalah aplikasi untuk seller/penjual, seller dapat memanage pesanan, mengkonfirmasi dll"
+            stacks={[
+              "HTML",
+              "CSS",
+              "PHP",
+              "JavaScript",
+              "Laravel",
+              "jQuery",
+              "Tailwind CSS",
+              "MySQL",
+            ]}
+            website="https://usaha-bersama.hanifdev.my.id/seller/auth/login-as-seller/"
+            github="https://github.com/JamaludinHanif/Usaha-Bersama"
+          />
+
+          <Project
+            title="Kuis XI Rpl 1"
+            img="/img/portfolio/kuis-xirpl1.png"
+            about="Website ini dikembangkan sebagai proyek perwakilan kelas XI RPL 1 untuk acara pameran yang diselenggarakan di SMK Pertiwi Kuningan."
+            stacks={[
+              "HTML",
+              "CSS",
+              "JavaScript",
+              "React Js",
+              "Tailwind CSS",
+              "Ant Design",
+            ]}
+            website="https://kuis-xirpl1-v1.vercel.app/"
+            github="https://github.com/JamaludinHanif/Kuis-xiRpl1"
+          />
+
+          <Project
+            title="Home Screen Gojek (UI)"
+            img="/img/portfolio/home-screen-gojek.png"
+            about="Home Screen Gojek UI ini adalah projek flutter pertama saya, yang dimana studi kasus yang saya buat pada pembelajaran flutter ini saya ambil untuk membuat UI home screen Gojek"
+            stacks={[
+              "Flutter",
+              "Dart",
+              "Figma",
+            ]}
+            website=""
+            github="https://github.com/JamaludinHanif/HomeScreen-Gojek-UI"
+          />
+          
+          <Project
+            title="Todo List XII Rpl"
+            img="/img/portfolio/todolist-rpl1.png"
+            about="Website ini digunakan untuk Ujian Kompetensi Keahlian (UKK) Eksternal bagi siswa jurusan Rekayasa Perangkat Lunak (RPL). Website ini dirancang sesederhana mungkin agar mudah dipelajari dan dipahami."
+            stacks={[
+              "PHP",
+              "MySQL",
+              "CSS",
+              "HTML",
+            ]}
+            website=""
+            github="https://github.com/JamaludinHanif/app-todolist-rpl1"
+          />
+
+        </div>
+      </div>
+    </section>
+    <!--================ End Projects Area =================-->
+    <div class="" style="height: 20px"></div>
+    <!--================ Start Contact Area =================-->
+    <section class="contact-area" id="contact">
+      <div class="container">
+        <div class="row justify-content-center align-items-center">
+          <div class="col-12 col-sm-12 col-md-8">
+            <div class="main_title">
+              <h2>HUBUNGI SAYA</h2>
+            </div>
+
+            <div class="card p-4 shadow border-0">
+              <form
+                id="contact-form"
+                method="POST"
+              >
+                <div class="form-group">
+                  <label for="name">Email:</label>
+                  <input
+                    id="form-email"
+                    class="form-control col-12"
+                    placeholder="Masukan email anda"
+                    type="email"
+                    name="email"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="name">Name:</label>
+                  <input
+                    id="form-name"
+                    class="form-control col-12"
+                    placeholder="Masukan nama anda"
+                    type="text"
+                    name="name"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="name">Message:</label>
+                  <textarea
+                    id="form-message"
+                    class="form-control col-12"
+                    placeholder="Masukan pesan anda"
+                    rows="8"
+                    name="message"
+                    required></textarea>
+                </div>
+
+                <button
+                  class="primary_btn float-right mt-1 btn-block"
+                  type="submit"
+                >
+                  <span>Kirim Pesan</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--================ End Newsletter Area =================-->
+
+    <ProjectDetail />
+  </main>
+</Layout>
+
+<script>
+  document.getElementById("contact-form").addEventListener("submit", async function (e) {
+    e.preventDefault();
+    
+    const form = e.target;
+    const formData = new FormData(form);
+
+    try {
+      const response = await fetch("https://script.google.com/macros/s/AKfycbxb8fGb6MzvmrPLXxpSQ1gWK8wwwiAywdY_OOYZw1HvDjs3alhbpTCQ0DCzcTkd1KVPrQ/exec", {
+        method: "POST",
+        body: formData,
+      });
+
+      if (response.ok) {
+        alert("Pesan berhasil dikirim! Kami akan segera menghubungi Anda.");
+        form.reset(); // Kosongkan formulir
+      } else {
+        alert("Terjadi kesalahan. Silakan coba lagi.");
+      }
+    } catch (error) {
+      alert("Koneksi gagal. Pastikan Anda terhubung ke internet.");
+    }
+  });
+</script>
